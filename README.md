@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Renggana! 👋
 
-<!--
-**RengganaKurniawan/RengganaKurniawan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an Informatics student and software developer passionate about building practical solutions across the stack—from web architectures and data analysis to hardware prototyping and game development.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+* **Frontend:** JavaScript, React, Vite, Material UI
+* **Backend:** Python, Django, Java
+* **Data & Analytics:** NetworkX, Tweepy, Cytoscape.js
+* **Hardware & IoT:** ESP32, MQTT, C++
+* **Creative:** Maya 2026, Game Mechanics Design
+  
+### 📫 Let's Connect
+* **LinkedIn:** www.linkedin.com/in/renggana-kurniawan
+* **Email:** rengganask@gmail.com
